@@ -1,0 +1,13 @@
+{
+  "name": "rwa-intel-api",
+  "version": "1.0.0",
+  "description": "Free RWA Intelligence API for AI agents — data + context + signal",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["rwa", "defi", "agents", "api", "intelligence"],
+  "author": "Adithi (@0x_adithi)",
+  "license": "MIT"
+}
